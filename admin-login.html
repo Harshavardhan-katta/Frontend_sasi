@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body class="admin-login-page">
+  <div class="form-container">
+
+    <!-- RIGHT: Form side -->
+    <div class="form-side">
+      <h1>Admin Sign In</h1>
+      <div id="admin-login-form-message"></div>
+      <div class="or-divider">use your admin credentials</div>
+
+      <form id="admin-login-form">
+        <label for="adminId">Admin ID</label>
+        <input type="text" id="adminId" name="adminId" placeholder="Enter Admin ID" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+        <div>
+          <input type="submit" value="SIGN IN">
+        </div>
+      </form>
+
+      <p class="footer-text">Not an admin? <a href="signup.html">Customer Signup</a></p>
+    </div>
+
+    <!-- LEFT: Green Panel -->
+    <div class="green-panel">
+      <h2>Welcome<br>Back!</h2>
+      <p>This is a restricted area.<br>Please sign in to continue.</p>
+      <a href="login.html" class="panel-btn">User Login</a>
+    </div>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
